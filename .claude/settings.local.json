@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew --refresh-dependencies)",
+      "Bash(./gradlew :app:checkDebugAarMetadata --info)",
+      "Bash(./gradlew :app:checkDebugAarMetadata)"
+    ]
+  }
+}
